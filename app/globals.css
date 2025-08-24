@@ -1,0 +1,84 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 210 40% 14%;
+    --card: 0 0% 100%;
+    --card-foreground: 210 40% 14%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 40% 14%;
+    --primary: 210 100% 14%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 210 40% 98%;
+    --secondary-foreground: 210 40% 14%;
+    --muted: 210 40% 98%;
+    --muted-foreground: 215 16% 47%;
+    --accent: 0 100% 27%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 100% 27%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 210 100% 14%;
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 210 40% 14%;
+    --foreground: 0 0% 100%;
+    --card: 210 40% 14%;
+    --card-foreground: 0 0% 100%;
+    --popover: 210 40% 14%;
+    --popover-foreground: 0 0% 100%;
+    --primary: 0 0% 100%;
+    --primary-foreground: 210 40% 14%;
+    --secondary: 217 32% 17%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 217 32% 17%;
+    --muted-foreground: 215 20% 65%;
+    --accent: 0 100% 27%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 100% 27%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 217 32% 17%;
+    --input: 217 32% 17%;
+    --ring: 212 72% 59%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+  }
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-heading);
+  }
+}
+
+/* Custom patriotic styling */
+.patriot-gradient {
+  background: linear-gradient(135deg, #002147 0%, #1e3a5f 100%);
+}
+
+.patriot-text-gradient {
+  background: linear-gradient(135deg, #8b0000 0%, #002147 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.patriot-border {
+  border-image: linear-gradient(90deg, #8b0000, #002147, #8b0000) 1;
+}
